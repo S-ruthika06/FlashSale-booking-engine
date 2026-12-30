@@ -26,3 +26,7 @@ Booking	  id, user id, event id, status, created at	                     Postgre
 Payment	  id, booking id, amount, status, idempotency key, created at	   PostgreSQL
 Seathold	event id + seat id → user id, expires in 5 min	                 Redis
 bookingseat  booking id,seat id                                          PostgreSQL
+
+High level design
+<img width="892" height="402" alt="image" src="https://github.com/user-attachments/assets/d562ca1f-6d15-4729-bad4-c8e51e519b00" />
+
