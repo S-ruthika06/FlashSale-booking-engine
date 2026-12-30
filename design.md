@@ -22,6 +22,7 @@ Entity	  Main fields	                                                   Stored i
 User      id, name, email, password hash	                               PostgreSQL
 Event	    id, name, start time, total seats	                             PostgreSQL
 Seat	    id, event id, seat number, status	                             PostgreSQL
-Booking	  id, user id, seat id, status, created at	                     PostgreSQL
+Booking	  id, user id, event id, status, created at	                     PostgreSQL
 Payment	  id, booking id, amount, status, idempotency key, created at	   PostgreSQL
 Seathold	event id + seat id → user id, expires in 5 min	                 Redis
+bookingseat  booking id,seat id                                          PostgreSQL
