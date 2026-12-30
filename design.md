@@ -11,7 +11,7 @@ Non functional requirements:
 
 1. consistency over availabilty, seat list can be a sec out of date but booking cant be
 2. low latency for fast booking
-3. scalable to support millions  of users surging at once
+3. scalable to support users surging at once
 4. fault tolerance, if app restarts no confirmed booking is lost
 5. rate limiting, 5 hold attempts per user per min
   
