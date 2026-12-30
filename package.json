@@ -1,0 +1,25 @@
+{
+  "name": "flashsale-booking-engine",
+  "version": "1.0.0",
+  "description": "A Ticket Booking Backend with a special case of \"Flash sale\" where many users compete for few seats",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/S-ruthika06/FlashSale-booking-engine.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/S-ruthika06/FlashSale-booking-engine/issues"
+  },
+  "homepage": "https://github.com/S-ruthika06/FlashSale-booking-engine#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
